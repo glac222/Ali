@@ -1642,7 +1642,7 @@ function assistant_dispatch(string $name, array $args, array &$changed, array &$
 
 function deepseek_call(array $messages, ?array $tools): array
 {
-    $payload = ['model' => ALI_MODEL, 'max_tokens' => 900, 'temperature' => 0.3, 'messages' => $messages];
+    $payload = ['model' => ALI_MODEL, 'max_tokens' => 4000, 'temperature' => 0.3, 'messages' => $messages];
     if ($tools) {
         $payload['tools'] = $tools;
         $payload['tool_choice'] = 'auto';
